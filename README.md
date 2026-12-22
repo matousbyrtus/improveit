@@ -2,7 +2,7 @@
 
 Webová výuková aplikace pro první seznámení se síťovými zařízeními, kabeláží a vybavením síťové laboratoře. Uživatel se pohybuje v 3D modelu skutečné síťové učebny naší školy, kliká na zařízení, porty a kabely a čte o nich informace.
 
-Projekt vznikl jako školní projekt pro učitele počítačových sítí Ing. Jakuba Koláře. Autory jsou Matouš Byrtus a Viktor (viz přispěvatelé repozitáře).
+Projekt vznikl jako školní projekt pro učitele počítačových sítí Ing. Jakuba Koláře. Autory jsou Matouš Byrtus a Viktor Gajda (viz přispěvatelé repozitáře).
 
 **Stav:** příprava technického prototypu (Fáze 1). Žádný funkční kód zatím v repozitáři není.
 
